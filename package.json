@@ -1,0 +1,14 @@
+{
+  "name": "helium-ytmusic-prism",
+  "version": "2.2.1",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/prism.js --outfile scripts/prism.js --target browser --format iife --minify",
+    "package": "bun run build && mkdir -p release && zip -r release/helium-ytmusic-prism-v2.2.1.zip manifest.json LICENSE README.md styles scripts"
+  },
+  "dependencies": {
+    "ogl": "1.0.11"
+  }
+}

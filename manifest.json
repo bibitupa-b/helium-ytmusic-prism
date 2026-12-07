@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Helium Prism TUI for YouTube Music",
+  "version": "2.2.1",
+  "description": "Lightweight ASCII-2 / TUI overhaul for music.youtube.com with 24 FPS Helium Prism WebGL Shimmer, JetBrains Mono, uniform square grids, and zero blur overhead.",
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "css": ["styles/prism.css"],
+      "js": ["scripts/prism.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

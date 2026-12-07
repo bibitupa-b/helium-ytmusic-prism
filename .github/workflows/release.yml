@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install
+      - run: bun run build
+      - name: Package extension
+        run: |
+          mkdir -p release
+          zip -r "release/helium-ytmusic-prism-${GITHUB_REF_NAME}.zip" manifest.json LICENSE README.md styles scripts
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: release/helium-ytmusic-prism-*.zip
+          generate_release_notes: true
