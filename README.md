@@ -10,6 +10,16 @@ Designed to match the **Helium Prism** aesthetic with a live 24 FPS WebGL2 Shimm
 
 ---
 
+## Showcase
+
+### Home & Clean TUI Grids
+![Home & TUI Grids](assets/showcase-home.png)
+
+### 1:1 Now Playing & `ncmpcpp`-style Queue
+![Now Playing & Queue](assets/showcase-now-playing.png)
+
+---
+
 ## Features
 
 - **Helium Prism WebGL2 Shimmer (24 FPS):** Uses the authentic Helium Prism GLSL shimmer & grain renderer (`ogl`), throttled to ~24 FPS with automatic pause on hidden tabs and `prefers-reduced-motion` support.
