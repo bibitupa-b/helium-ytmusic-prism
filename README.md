@@ -1,5 +1,9 @@
 # Helium Prism TUI for YouTube Music
 
+![Helium Prism TUI for YouTube Music](docs/assets/helium-prism-readme.png)
+
+**[Download latest release](https://github.com/bibitupa-b/helium-ytmusic-prism/releases/latest)**
+
 A lightweight, zero-blur **ASCII-2 / TUI** overhaul for `music.youtube.com` built as a standalone Manifest V3 extension for **Helium** (and other Chromium browsers).
 
 Designed to match the **Helium Prism** aesthetic with a live 24 FPS WebGL2 Shimmer backdrop, **JetBrains Mono** typography, uniform square album grids, an `ncmpcpp`-inspired Now Playing queue, and minimal GPU/CPU overhead.
